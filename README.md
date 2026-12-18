@@ -1,8 +1,8 @@
 # Lantern Oath 🏮
 
-![Static game](https://img.shields.io/badge/game-static%20HTML5-orange)
-![No build step](https://img.shields.io/badge/build-none-brightgreen)
-![License MIT](https://img.shields.io/badge/license-MIT-blue)
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/sofiwindi84/lantern-oath/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/sofiwindi84/lantern-oath/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A card duel of four elements, built for the make.fun bounty
 [Make the best card game](https://make.fun/c/best-card-game-20261218-0000).
