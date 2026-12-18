@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Oath — a card duel of four elements</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main id="table">
+  <header id="hud">
+    <div class="fighter" id="foeHud">
+      <div class="portrait foeFace" aria-hidden="true"><span class="eye"></span><span class="eye"></span></div>
+      <div>
+        <div class="fighterName">The Keeper</div>
+        <div class="lifeBar"><div id="foeLifeFill"></div><span id="foeLifeText"></span></div>
+      </div>
+      <div id="intent" title="The Keeper telegraphs its next stance"></div>
+    </div>
+    <div id="roundBadge">Round <b id="roundNum">1</b></div>
+    <div class="fighter" id="youHud">
+      <div>
+        <div class="fighterName right">You, Oathbearer</div>
+        <div class="lifeBar you"><div id="youLifeFill"></div><span id="youLifeText"></span></div>
+      </div>
+      <div class="portrait youFace" aria-hidden="true"><span class="flame"></span></div>
+    </div>
+  </header>
+
+  <section id="foeHand" class="handRow backs" aria-label="Keeper hand"></section>
+  <section id="foeBoard" class="boardRow" aria-label="Keeper board"></section>
+
+  <section id="clashStrip">
+    <div id="message" role="status">Light your lantern.</div>
+    <div id="comboBanner" aria-live="polite"></div>
+  </section>
+
+  <section id="youBoard" class="boardRow" aria-label="Your board"></section>
+  <section id="youHand" class="handRow" aria-label="Your hand"></section>
+
+  <footer id="controls">
+    <div id="energy" aria-label="Energy"></div>
+    <div id="deckInfo"></div>
+    <button id="sacrificeBtn" type="button">Sacrifice a card <kbd>D</kbd></button>
+    <button id="endBtn" type="button">End turn &amp; clash <kbd>Enter</kbd></button>
+    <button id="helpBtn" type="button">How to play <kbd>H</kbd></button>
+    <button id="soundBtn" type="button">Sound: on</button>
+  </footer>
+</main>
+
+<div id="overlay">
+  <div id="overlayCard">
+    <div id="overlayArt" aria-hidden="true"></div>
+    <h1 id="overlayTitle">Lantern Oath</h1>
+    <p id="overlayText"></p>
+    <div id="overlaySuits"></div>
+    <button id="overlayBtn" type="button">Begin the duel</button>
+    <p class="tiny">Mouse or keys 1–5 to play a card · Enter ends the turn · D sacrifices</p>
+  </div>
+</div>
+
+<div id="fx" aria-hidden="true"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
